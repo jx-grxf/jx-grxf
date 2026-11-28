@@ -10,7 +10,7 @@ Austria · HTL Kaindorf an der Sulm · Swift · TypeScript · Rust
 [![Email](https://img.shields.io/badge/contact@johannesgrof.me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@johannesgrof.me)
 
 <!-- counters:start -->
-**48** public repositories · **81** releases shipped · latest **[beamng-drivetech v1.3.0](https://github.com/jx-grxf/beamng-drivetech/releases/tag/v1.3.0)**
+**48** public repositories · **84** releases shipped · latest **[agent-presence v0.4.1](https://github.com/jx-grxf/agent-presence/releases/tag/v0.4.1)**
 <!-- counters:end -->
 
 </div>
@@ -23,7 +23,7 @@ problem I ran into myself: a workflow with too many steps, a device that won't c
 app that should exist and doesn't.
 
 <!-- now:start -->
-**On the workbench right now:** [axbridge](https://github.com/jx-grxf/axbridge), last pushed 23 Nov 2026.
+**On the workbench right now:** [scoop-bucket](https://github.com/jx-grxf/scoop-bucket), last pushed 28 Nov 2026.
 <!-- now:end -->
 
 ---
@@ -143,9 +143,9 @@ Newest first:
 <!-- releases:start -->
 | Project | Version | Released |
 | :--- | :--- | :--- |
+| **[agent-presence](https://github.com/jx-grxf/agent-presence/releases/tag/v0.4.1)** | `v0.4.1` | 28 Nov 2026 |
+| **[dirhop](https://github.com/jx-grxf/dirhop/releases/tag/v0.4.0)** | `v0.4.0` | 28 Nov 2026 |
 | **[beamng-drivetech](https://github.com/jx-grxf/beamng-drivetech/releases/tag/v1.3.0)** | `v1.3.0` | 19 Nov 2026 |
-| **[agent-presence](https://github.com/jx-grxf/agent-presence/releases/tag/v0.3.1)** | `v0.3.1` | 12 Nov 2026 |
-| **[dirhop](https://github.com/jx-grxf/dirhop/releases/tag/v0.3.1)** | `v0.3.1` | 08 Nov 2026 |
 | **[PatchPilot](https://github.com/jx-grxf/PatchPilot/releases/tag/v2.1.0)** | `v2.1.0` | 02 Nov 2026 |
 | **[cswap](https://github.com/jx-grxf/cswap/releases/tag/v2.1.1)** | `v2.1.1` | 22 Oct 2026 |
 <!-- releases:end -->

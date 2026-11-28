@@ -1,25 +1,25 @@
 {
   "public_repos": 48,
-  "releases_shipped": 81,
-  "downloads": 9409,
+  "releases_shipped": 84,
+  "downloads": 9541,
   "releases": [
+    {
+      "repo": "agent-presence",
+      "tag": "v0.4.1",
+      "published": "2026-11-28T14:56:24Z",
+      "url": "https://github.com/jx-grxf/agent-presence/releases/tag/v0.4.1"
+    },
+    {
+      "repo": "dirhop",
+      "tag": "v0.4.0",
+      "published": "2026-11-28T13:14:28Z",
+      "url": "https://github.com/jx-grxf/dirhop/releases/tag/v0.4.0"
+    },
     {
       "repo": "beamng-drivetech",
       "tag": "v1.3.0",
       "published": "2026-11-19T19:23:00Z",
       "url": "https://github.com/jx-grxf/beamng-drivetech/releases/tag/v1.3.0"
-    },
-    {
-      "repo": "agent-presence",
-      "tag": "v0.3.1",
-      "published": "2026-11-12T13:44:04Z",
-      "url": "https://github.com/jx-grxf/agent-presence/releases/tag/v0.3.1"
-    },
-    {
-      "repo": "dirhop",
-      "tag": "v0.3.1",
-      "published": "2026-11-08T15:16:35Z",
-      "url": "https://github.com/jx-grxf/dirhop/releases/tag/v0.3.1"
     },
     {
       "repo": "PatchPilot",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "axbridge",
-    "pushed": "2026-11-23T18:43:37Z",
-    "url": "https://github.com/jx-grxf/axbridge"
+    "repo": "scoop-bucket",
+    "pushed": "2026-11-28T14:56:30Z",
+    "url": "https://github.com/jx-grxf/scoop-bucket"
   }
 }
