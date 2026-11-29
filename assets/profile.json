@@ -1,7 +1,7 @@
 {
   "public_repos": 48,
   "releases_shipped": 84,
-  "downloads": 9603,
+  "downloads": 9704,
   "releases": [
     {
       "repo": "agent-presence",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "scoop-bucket",
-    "pushed": "2026-11-28T14:56:30Z",
-    "url": "https://github.com/jx-grxf/scoop-bucket"
+    "repo": "cswap",
+    "pushed": "2026-11-29T20:13:52Z",
+    "url": "https://github.com/jx-grxf/cswap"
   }
 }
