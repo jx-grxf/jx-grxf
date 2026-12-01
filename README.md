@@ -23,7 +23,7 @@ problem I ran into myself: a workflow with too many steps, a device that won't c
 app that should exist and doesn't.
 
 <!-- now:start -->
-**On the workbench right now:** [cswap](https://github.com/jx-grxf/cswap), last pushed 29 Nov 2026.
+**On the workbench right now:** [oeffigo-status-public-archive](https://github.com/jx-grxf/oeffigo-status-public-archive), last pushed 30 Nov 2026.
 <!-- now:end -->
 
 ---
