@@ -1,7 +1,7 @@
 {
   "public_repos": 48,
   "releases_shipped": 84,
-  "downloads": 10301,
+  "downloads": 10487,
   "releases": [
     {
       "repo": "agent-presence",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "kontobuch-downloads",
-    "pushed": "2026-12-02T12:03:18Z",
-    "url": "https://github.com/jx-grxf/kontobuch-downloads"
+    "repo": "typesilk",
+    "pushed": "2026-12-03T13:40:20Z",
+    "url": "https://github.com/jx-grxf/typesilk"
   }
 }

@@ -23,7 +23,7 @@ problem I ran into myself: a workflow with too many steps, a device that won't c
 app that should exist and doesn't.
 
 <!-- now:start -->
-**On the workbench right now:** [kontobuch-downloads](https://github.com/jx-grxf/kontobuch-downloads), last pushed 02 Dec 2026.
+**On the workbench right now:** [typesilk](https://github.com/jx-grxf/typesilk), last pushed 03 Dec 2026.
 <!-- now:end -->
 
 ---
