@@ -1,7 +1,7 @@
 {
-  "public_repos": 48,
+  "public_repos": 49,
   "releases_shipped": 84,
-  "downloads": 10487,
+  "downloads": 10600,
   "releases": [
     {
       "repo": "agent-presence",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "typesilk",
-    "pushed": "2026-12-03T13:40:20Z",
-    "url": "https://github.com/jx-grxf/typesilk"
+    "repo": "wintry",
+    "pushed": "2026-12-04T20:22:55Z",
+    "url": "https://github.com/jx-grxf/wintry"
   }
 }
