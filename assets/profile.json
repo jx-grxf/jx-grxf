@@ -1,7 +1,7 @@
 {
   "public_repos": 49,
   "releases_shipped": 84,
-  "downloads": 10600,
+  "downloads": 10686,
   "releases": [
     {
       "repo": "agent-presence",
@@ -36,7 +36,7 @@
   ],
   "now": {
     "repo": "wintry",
-    "pushed": "2026-12-04T20:22:55Z",
+    "pushed": "2026-12-04T21:01:04Z",
     "url": "https://github.com/jx-grxf/wintry"
   }
 }
