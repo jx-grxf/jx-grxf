@@ -1,7 +1,7 @@
 {
   "public_repos": 49,
   "releases_shipped": 84,
-  "downloads": 10862,
+  "downloads": 10963,
   "releases": [
     {
       "repo": "agent-presence",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "beamng-drivetech",
-    "pushed": "2026-12-05T14:33:51Z",
-    "url": "https://github.com/jx-grxf/beamng-drivetech"
+    "repo": "wintry",
+    "pushed": "2026-12-06T17:08:41Z",
+    "url": "https://github.com/jx-grxf/wintry"
   }
 }
