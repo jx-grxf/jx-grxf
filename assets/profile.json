@@ -1,7 +1,7 @@
 {
   "public_repos": 49,
   "releases_shipped": 84,
-  "downloads": 11052,
+  "downloads": 11221,
   "releases": [
     {
       "repo": "agent-presence",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "wintry",
-    "pushed": "2026-12-06T17:08:41Z",
-    "url": "https://github.com/jx-grxf/wintry"
+    "repo": "BriskEdit",
+    "pushed": "2026-12-07T22:31:38Z",
+    "url": "https://github.com/jx-grxf/BriskEdit"
   }
 }
