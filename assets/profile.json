@@ -1,7 +1,7 @@
 {
   "public_repos": 49,
   "releases_shipped": 84,
-  "downloads": 14875,
+  "downloads": 14958,
   "releases": [
     {
       "repo": "agent-presence",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "PatchPilot",
-    "pushed": "2026-12-23T01:13:45Z",
-    "url": "https://github.com/jx-grxf/PatchPilot"
+    "repo": "BriskEdit",
+    "pushed": "2026-12-23T09:40:07Z",
+    "url": "https://github.com/jx-grxf/BriskEdit"
   }
 }
