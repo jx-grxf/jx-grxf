@@ -1,7 +1,7 @@
 {
   "public_repos": 49,
   "releases_shipped": 84,
-  "downloads": 15176,
+  "downloads": 15307,
   "releases": [
     {
       "repo": "agent-presence",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "BriskEdit",
-    "pushed": "2026-12-23T09:40:07Z",
-    "url": "https://github.com/jx-grxf/BriskEdit"
+    "repo": "oeffigo-status-public-archive",
+    "pushed": "2026-12-24T14:12:06Z",
+    "url": "https://github.com/jx-grxf/oeffigo-status-public-archive"
   }
 }
