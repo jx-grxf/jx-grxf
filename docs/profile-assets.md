@@ -36,7 +36,8 @@ GitHub API errors abort the refresh before any file is written, which preserves
 the last good snapshot. The snapshot records release dates, never a generation
 timestamp, so an unchanged profile produces no commit.
 
-`Profile assets` verifies every push and pull request. On the default branch it
+`Profile assets` verifies every pull request and every push to `main` that touches
+the profile files. On the default branch it
 also refreshes every six hours (00:23, 06:23, 12:23 and 18:23 UTC) or on manual
 dispatch, and commits only when the data changed. Dispatching on a feature branch
 only verifies. GitHub may delay scheduled runs: this is a snapshot, not a live feed.
@@ -76,8 +77,6 @@ The badges are external services and can fail independently of this repository:
 | :--- | :--- |
 | `img.shields.io` | Contact badges and the individual technology badges. |
 | `skillicons.dev` | The four icon rows in "What I work with". |
-| `readme-typing-svg.demolab.com` | The animated line under the name. |
-| `img.shields.io/github/downloads/…` | Per-project download counts in the work table. |
 
 If one of them goes down, the page still reads correctly; only the images break.
 Nothing here depends on them for meaning, and the alt text carries the content.
