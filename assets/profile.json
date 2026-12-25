@@ -1,13 +1,13 @@
 {
   "public_repos": 49,
-  "releases_shipped": 84,
-  "downloads": 15410,
+  "releases_shipped": 85,
+  "downloads": 15570,
   "releases": [
     {
       "repo": "agent-presence",
-      "tag": "v0.4.1",
-      "published": "2026-11-28T14:56:24Z",
-      "url": "https://github.com/jx-grxf/agent-presence/releases/tag/v0.4.1"
+      "tag": "v0.5.0",
+      "published": "2026-12-25T12:20:24Z",
+      "url": "https://github.com/jx-grxf/agent-presence/releases/tag/v0.5.0"
     },
     {
       "repo": "dirhop",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "BeamMac",
-    "pushed": "2026-12-24T20:48:36Z",
-    "url": "https://github.com/jx-grxf/BeamMac"
+    "repo": "scoop-bucket",
+    "pushed": "2026-12-25T12:20:30Z",
+    "url": "https://github.com/jx-grxf/scoop-bucket"
   }
 }
