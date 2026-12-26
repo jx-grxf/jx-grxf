@@ -1,7 +1,7 @@
 {
   "public_repos": 49,
   "releases_shipped": 85,
-  "downloads": 15677,
+  "downloads": 15753,
   "releases": [
     {
       "repo": "agent-presence",
@@ -35,8 +35,8 @@
     }
   ],
   "now": {
-    "repo": "scoop-bucket",
-    "pushed": "2026-12-25T12:20:30Z",
-    "url": "https://github.com/jx-grxf/scoop-bucket"
+    "repo": "mailidx",
+    "pushed": "2026-12-26T10:38:01Z",
+    "url": "https://github.com/jx-grxf/mailidx"
   }
 }
