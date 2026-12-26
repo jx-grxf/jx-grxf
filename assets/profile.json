@@ -1,7 +1,7 @@
 {
   "public_repos": 49,
   "releases_shipped": 85,
-  "downloads": 15753,
+  "downloads": 15839,
   "releases": [
     {
       "repo": "agent-presence",
@@ -36,7 +36,7 @@
   ],
   "now": {
     "repo": "mailidx",
-    "pushed": "2026-12-26T10:38:01Z",
+    "pushed": "2026-12-26T19:30:15Z",
     "url": "https://github.com/jx-grxf/mailidx"
   }
 }
