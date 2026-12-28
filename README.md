@@ -23,7 +23,7 @@ problem I ran into myself: a workflow with too many steps, a device that won't c
 app that should exist and doesn't.
 
 <!-- now:start -->
-**On the workbench right now:** [mailidx](https://github.com/jx-grxf/mailidx), last pushed 26 Dec 2026.
+**On the workbench right now:** [BeamMac](https://github.com/jx-grxf/BeamMac), last pushed 28 Dec 2026.
 <!-- now:end -->
 
 ---
