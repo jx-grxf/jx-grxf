@@ -10,7 +10,7 @@ Austria · HTL Kaindorf an der Sulm · Swift · TypeScript · Rust
 [![Email](https://img.shields.io/badge/contact@johannesgrof.me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@johannesgrof.me)
 
 <!-- counters:start -->
-**49** public repositories · **85** releases shipped · latest **[agent-presence v0.5.0](https://github.com/jx-grxf/agent-presence/releases/tag/v0.5.0)**
+**50** public repositories · **85** releases shipped · latest **[agent-presence v0.5.0](https://github.com/jx-grxf/agent-presence/releases/tag/v0.5.0)**
 <!-- counters:end -->
 
 </div>
@@ -23,7 +23,7 @@ problem I ran into myself: a workflow with too many steps, a device that won't c
 app that should exist and doesn't.
 
 <!-- now:start -->
-**On the workbench right now:** [BeamMac](https://github.com/jx-grxf/BeamMac), last pushed 28 Dec 2026.
+**On the workbench right now:** [cswap](https://github.com/jx-grxf/cswap), last pushed 28 Dec 2026.
 <!-- now:end -->
 
 ---
