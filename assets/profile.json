@@ -1,8 +1,14 @@
 {
   "public_repos": 50,
-  "releases_shipped": 85,
-  "downloads": 16319,
+  "releases_shipped": 86,
+  "downloads": 16377,
   "releases": [
+    {
+      "repo": "cswap",
+      "tag": "v2.2.0",
+      "published": "2026-12-28T23:45:57Z",
+      "url": "https://github.com/jx-grxf/cswap/releases/tag/v2.2.0"
+    },
     {
       "repo": "agent-presence",
       "tag": "v0.5.0",
@@ -26,17 +32,11 @@
       "tag": "v2.1.0",
       "published": "2026-11-02T17:02:13Z",
       "url": "https://github.com/jx-grxf/PatchPilot/releases/tag/v2.1.0"
-    },
-    {
-      "repo": "cswap",
-      "tag": "v2.1.1",
-      "published": "2026-10-22T18:26:16Z",
-      "url": "https://github.com/jx-grxf/cswap/releases/tag/v2.1.1"
     }
   ],
   "now": {
     "repo": "cswap",
-    "pushed": "2026-12-28T22:10:29Z",
+    "pushed": "2026-12-28T23:40:00Z",
     "url": "https://github.com/jx-grxf/cswap"
   }
 }
